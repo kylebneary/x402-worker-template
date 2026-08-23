@@ -1,0 +1,28 @@
+{
+  "name": "x402-worker-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Cloudflare Worker scaffold for an x402-paid API endpoint (Hono + @x402/hono + CDP facilitator).",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.29.0",
+    "@x402/core": "^2.13.0",
+    "@x402/evm": "^2.13.0",
+    "@x402/fetch": "^2.13.0",
+    "@x402/hono": "^2.13.0",
+    "hono": "^4.7.1",
+    "viem": "^2.21.26"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260501.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.0.0"
+  }
+}

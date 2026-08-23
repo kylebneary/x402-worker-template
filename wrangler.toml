@@ -1,0 +1,10 @@
+name = "x402-worker-template"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+
+# Ships on the free *.workers.dev subdomain by default. To put it on a custom
+# domain instead, add the zone in Cloudflare and uncomment:
+#
+# routes = [
+#   { pattern = "api.YOUR-DOMAIN.com/*", zone_name = "YOUR-DOMAIN.com" }
+# ]

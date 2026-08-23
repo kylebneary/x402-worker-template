@@ -1,0 +1,16 @@
+# Secrets
+cdp_api_key*.json
+cdp_wallet_secret.txt
+anthropic_api_key*.txt
+
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+*.log
+.DS_Store
+Thumbs.db
